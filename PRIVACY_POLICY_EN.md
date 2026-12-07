@@ -1,8 +1,8 @@
 ---
 title: Privacy Policy - Rekisi Map Note
 description: Privacy Policy for the Rekisi Map Note app. This document describes how personal data is collected, used, and protected.
-version: 0.7
-lastUpdated: 2026-11-13
+version: 0.8
+lastUpdated: 2026-12-07
 lang: en
 updatedLabel: Last updated
 assetDepth: 2
@@ -70,10 +70,12 @@ Sync to the app-specific storage of iCloud (iOS) and Google Drive (Android) is p
 
 ### 2.3 Network Access for Displaying the Map
 
-To display the map, the app downloads map images from the provider's server (GSI Tiles from the Geospatial Information Authority of Japan are planned).
+To display the map, the app downloads map data (map shapes and place names based on OpenStreetMap) and font data for drawing place names from the servers of [OpenFreeMap](https://openfreemap.org/).
 
-- Only map images are downloaded. Your notes are never sent
-- When downloading, the provider's server receives information such as your IP address and the area of the map being displayed
+- Only map data is downloaded. Your notes are never sent
+- When downloading, the provider's server receives information such as your IP address, the area of the map being displayed, and your device type
+- OpenFreeMap is operated by Hyperknot Software Kft. (Hungary). According to [OpenFreeMap's privacy policy](https://openfreemap.org/privacy/), server logs are deleted after 7 days (up to 30 days while responding to misuse), and Cloudflare may be used to deliver the data. How the provider handles this information is governed by the privacy policies of OpenFreeMap and Cloudflare
+- Downloaded map data is temporarily stored in the app's own storage on your device to display the map faster
 - Communication uses SSL/TLS
 
 ### 2.4 Opening Links in Sources
@@ -153,7 +155,7 @@ If 10 or more events have changed since the last backup, or if 30 or more days h
 The app does not implement its own encryption layer. Data protection relies on the mechanisms provided by the OS and platform:
 
 - **Local data**: OS sandbox, device encryption, and screen lock (iOS/Android)
-- **When downloading map images**: SSL/TLS
+- **When downloading map data**: SSL/TLS
 
 Exported backup files are not encrypted. You choose where to save them (files on the device, cloud storage, etc.), and their protection depends on that location.
 
@@ -209,6 +211,7 @@ support (at) netplan.co.jp
 
 | Version | Date | Changes |
 |---------|-----|---------|
+| 0.8 | 2026-12-07 | Section 2.3: Changed the map provider from the planned GSI Tiles (Geospatial Information Authority of Japan) to OpenFreeMap. Added the operator, what the provider receives and how it is handled, and that downloaded map data is temporarily stored on the device. Section 5.1: Changed "map images" to "map data" |
 | 0.7 | 2026-11-13 | Sections 1.1 and 4.2: Added tags, now that the app can tag events. Section 4.3: Stated that exported files include tags, and how tags are handled when importing and merging |
 | 0.6 | 2026-11-11 | Section 2.4: Added that tapping a URL in a source opens it in the device's browser, and that the browser handles the communication and your notes are not sent |
 | 0.5 | 2026-11-10 | Sections 1.1 and 4.2: Removed tags and user-editable era definitions, which the app does not have yet. Section 4.1: Changed what can be exported to "all your events (including those in the trash)" to match Section 4.3. Section 4.3: Removed the note about era definitions and tags |
