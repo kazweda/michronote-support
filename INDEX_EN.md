@@ -60,4 +60,11 @@ How data is stored, synced, and backed up will be decided during development and
 
 ---
 
+## Data We Use
+
+- The place list used for place search is built from OpenStreetMap data (© OpenStreetMap contributors, [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/))
+- You can [download the place list included in the app](https://github.com/kazweda/rekisimapnote-support/releases/tag/places-2026-12-07)
+
+---
+
 [Privacy Policy](../privacy-policy/en/) | [日本語](../)
