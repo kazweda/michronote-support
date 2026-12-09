@@ -1,8 +1,8 @@
 ---
-title: Privacy Policy - Rekisi Map Note
-description: Privacy Policy for the Rekisi Map Note app. This document describes how personal data is collected, used, and protected.
-version: 0.8
-lastUpdated: 2026-12-07
+title: Privacy Policy - MiChroNote
+description: Privacy Policy for the MiChroNote app. This document describes how personal data is collected, used, and protected.
+version: 0.9
+lastUpdated: 2026-12-09
 lang: en
 updatedLabel: Last updated
 assetDepth: 2
@@ -14,7 +14,7 @@ assetDepth: 2
 
 ## Overview
 
-**Rekisi Map Note** (歴史マップノート) is a personal notebook app for writing events of Japanese history onto a map. This policy describes how the app collects, uses, and protects personal data.
+**MiChroNote** is a personal notebook app for writing down historical events on a map by era and place. This policy describes how the app collects, uses, and protects personal data.
 
 ---
 
@@ -211,6 +211,7 @@ support (at) netplan.co.jp
 
 | Version | Date | Changes |
 |---------|-----|---------|
+| 0.9 | 2026-12-09 | Renamed the app from "Rekisi Map Note" (歴史マップノート) to "MiChroNote". Overview: Described the app without limiting it to Japanese history |
 | 0.8 | 2026-12-07 | Section 2.3: Changed the map provider from the planned GSI Tiles (Geospatial Information Authority of Japan) to OpenFreeMap. Added the operator, what the provider receives and how it is handled, and that downloaded map data is temporarily stored on the device. Section 5.1: Changed "map images" to "map data" |
 | 0.7 | 2026-11-13 | Sections 1.1 and 4.2: Added tags, now that the app can tag events. Section 4.3: Stated that exported files include tags, and how tags are handled when importing and merging |
 | 0.6 | 2026-11-11 | Section 2.4: Added that tapping a URL in a source opens it in the device's browser, and that the browser handles the communication and your notes are not sent |

@@ -1,20 +1,20 @@
 ---
-title: Rekisi Map Note - Write Japanese History on Your Own Map
+title: MiChroNote - History on a map & timeline
 description: A notebook app for relearning Japanese history with an era slider and a map of Japan. In development for iOS & Android.
 lang: en
 pageType: promo
 assetDepth: 1
 ---
 
-# Rekisi Map Note
+# MiChroNote
 
-**Write Japanese history on your own map**
+**History on a map & timeline**
 
 > Currently in development. The release date will be announced on this page.
 
 ---
 
-## What is Rekisi Map Note?
+## What is MiChroNote?
 
 A notebook app for learning Japanese history by organizing events by era and place. Use it to relearn the basics or to dig deeper.
 
@@ -47,7 +47,7 @@ Look it up, write it down, and place it on the map. Notes you write yourself sta
 | Source | A URL, a book page, etc. |
 | Tags | People, battles, culture, etc. |
 
-Rekisi Map Note is a **notebook you write yourself**. Apart from the sample events, it does not include descriptions of historical events.
+MiChroNote is a **notebook you write yourself**. Apart from the sample events, it does not include descriptions of historical events.
 
 ---
 
@@ -63,7 +63,7 @@ How data is stored, synced, and backed up will be decided during development and
 ## Data We Use
 
 - The place list used for place search is built from OpenStreetMap data (© OpenStreetMap contributors, [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/))
-- You can [download the place list included in the app](https://github.com/kazweda/rekisimapnote-support/releases/tag/places-2026-12-07)
+- You can [download the place list included in the app](https://github.com/kazweda/michronote-support/releases/tag/places-2026-12-07)
 
 ---
 

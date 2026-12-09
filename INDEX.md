@@ -1,20 +1,20 @@
 ---
-title: 歴史マップノート - 日本史を、自分の地図に書き込もう
+title: MiChroNote - 歴史マップノート｜時代と場所で書き留める
 description: 時代スライダーと日本地図を使って、日本史の出来事を自分で書き込んでいく学び直しノート。iOS・Android 向けに開発中です。
 lang: ja
 pageType: promo
 assetDepth: 0
 ---
 
-# 歴史マップノート
+# MiChroNote
 
-**日本史を、自分の地図に書き込もう**
+**歴史マップノート｜時代と場所で書き留める**
 
 > 現在開発中です。公開時期は決まり次第、このページでお知らせします。
 
 ---
 
-## 歴史マップノートとは
+## MiChroNote とは
 
 日本史の出来事を、時代と場所で整理しながら学ぶノートアプリです。基礎から学び直したい人にも、もっと深く知りたい人にも使えます。
 
@@ -47,7 +47,7 @@ assetDepth: 0
 | 出典 | URL、本のページなど |
 | タグ | 人物、戦い、文化など |
 
-歴史マップノートは**自分で書くノート**です。出来事の解説は、時代の変わり目の見本を除いて内蔵していません。
+MiChroNote は**自分で書くノート**です。出来事の解説は、時代の変わり目の見本を除いて内蔵していません。
 
 ---
 
@@ -63,7 +63,7 @@ assetDepth: 0
 ## 使っているデータ
 
 - 地名で探すときの地名一覧は、OpenStreetMap のデータから作っています（© OpenStreetMap contributors、[ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/)）
-- アプリに入れている地名一覧は、[こちらからダウンロードできます](https://github.com/kazweda/rekisimapnote-support/releases/tag/places-2026-12-07)
+- アプリに入れている地名一覧は、[こちらからダウンロードできます](https://github.com/kazweda/michronote-support/releases/tag/places-2026-12-07)
 
 ---
 
