@@ -54,10 +54,10 @@ PROMO_CSS = """
 
 
 def build_html(markdown_text: str, meta: dict[str, str]) -> str:
-    title = meta.get("title", "歴史マップノート Privacy Policy")
+    title = meta.get("title", "MiChroNote Privacy Policy")
     description = meta.get(
         "description",
-        "歴史マップノート プライバシーポリシー",
+        "MiChroNote プライバシーポリシー",
     )
     last_updated = meta.get("lastUpdated", "")
     lang = meta.get("lang", "ja")
@@ -85,7 +85,7 @@ def build_html(markdown_text: str, meta: dict[str, str]) -> str:
     assets_prefix = "../" * int(depth) if depth else ""
     # アイコン画像を用意するまでは、アイコン関連のタグを出力しない
     has_icons = Path("assets/icons/app-icon-256.png").exists()
-    icon_alt = "Rekisi Map Note" if lang == "en" else "歴史マップノート アイコン"
+    icon_alt = "MiChroNote" if lang == "en" else "MiChroNote アイコン"
     icon_html = (
         f'<img class="app-icon" src="{assets_prefix}assets/icons/'
         f'app-icon-256.png" alt="{html.escape(icon_alt)}" width="96" '

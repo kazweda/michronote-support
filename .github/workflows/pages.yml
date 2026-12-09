@@ -1,4 +1,4 @@
-name: Deploy rekisimapnote Site (GitHub Pages)
+name: Deploy MiChroNote Site (GitHub Pages)
 
 on:
   push:
