@@ -1,16 +1,14 @@
 ---
 title: Privacy Policy - MiChroNote
 description: Privacy Policy for the MiChroNote app. This document describes how personal data is collected, used, and protected.
-version: 0.9
-lastUpdated: 2026-12-09
+version: 1.0
+lastUpdated: 2026-12-10
 lang: en
 updatedLabel: Last updated
 assetDepth: 2
 ---
 
 # Privacy Policy
-
-> This is a draft written before the app's release. Details of in-app purchases (a one-time purchase for cloud sync) will be added when they are introduced.
 
 ## Overview
 
@@ -32,6 +30,7 @@ assetDepth: 2
 | Identifier (a random string) | Automatic | Telling events apart and importing backups | Local storage on the device |
 | Metadata<br/>(created, updated, and moved-to-trash date/time) | Automatic | Managing your notes, the trash, and importing backups | Local storage on the device |
 | Date/time of the last backup | Automatic (when an export is completed) | Showing the last backup date and reminding you to export | App settings on the device |
+| Whether the purchase has been made | Automatic (when purchasing or restoring, and when checked at launch) | Removing the limit on the number of events (Section 3.3) | App settings on the device |
 
 The identifier is created for each event. It does not identify you or your device.
 
@@ -94,10 +93,18 @@ When you tap a URL written in an event's source, the page opens in your device's
 
 **The app does not include advertising.** No mechanism that tracks you, including ad SDKs, is built into the app.
 
-A one-time in-app purchase for cloud sync is planned for the future. The first released version has no in-app purchases.
+You can write up to 50 of your own events for free (sample events do not count). Buying the one-time in-app purchase "Unlimited Events" removes this limit. How information is handled when you make a purchase is described in Section 3.3.
 
-- Payments are processed by Apple (App Store) / Google (Google Play). The developer does not receive your name or payment information
-- When in-app purchases are introduced, the information they handle will be added to this policy before the change is announced
+### 3.3 Purchase Information
+
+"Unlimited Events" (one-time purchase) is purchased through the App Store (iOS) or Google Play (Android), and payment information (such as credit card numbers) is managed by Apple / Google. The developer does not collect or store the purchaser's personal information such as name or email address within the app.
+
+- **What the app handles**: The app checks the App Store / Google Play purchase records on the device, and stores only whether the purchase has been made (Section 1.1) on the device. Purchase records and this flag are never sent to the developer's servers or anywhere else
+- **Number of events**: Whether you have reached the limit is counted only on the device; the number of events is never sent
+- **iOS**: Through App Store Connect, the developer cannot obtain information that identifies individual purchasers (only aggregated sales data is available)
+- **Android**: Due to how Google Play works, for the purpose of handling refunds and order management, the developer may be able to see the purchaser's email address, etc. in the Google Play Console's "Order management" screen
+
+The privacy policies of Apple (App Store) / Google (Google Play) also apply to how purchase information is handled.
 
 ---
 
@@ -211,6 +218,7 @@ support (at) netplan.co.jp
 
 | Version | Date | Changes |
 |---------|-----|---------|
+| 1.0 | 2026-12-10 | Removed the draft note at the top, as the version to be published. Section 1.1: Added whether the purchase has been made. Section 3.2: Changed the planned one-time purchase for cloud sync to a one-time in-app purchase that removes the limit on the number of events (up to 50 of your own events for free; sample events do not count). Added Section 3.3: How payment information is handled, what purchase information the app handles, and that the number of events is never sent |
 | 0.9 | 2026-12-09 | Renamed the app from "Rekisi Map Note" (歴史マップノート) to "MiChroNote". Overview: Described the app without limiting it to Japanese history |
 | 0.8 | 2026-12-07 | Section 2.3: Changed the map provider from the planned GSI Tiles (Geospatial Information Authority of Japan) to OpenFreeMap. Added the operator, what the provider receives and how it is handled, and that downloaded map data is temporarily stored on the device. Section 5.1: Changed "map images" to "map data" |
 | 0.7 | 2026-11-13 | Sections 1.1 and 4.2: Added tags, now that the app can tag events. Section 4.3: Stated that exported files include tags, and how tags are handled when importing and merging |
