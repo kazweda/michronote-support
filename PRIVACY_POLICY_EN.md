@@ -1,8 +1,8 @@
 ---
 title: Privacy Policy - MiChroNote
 description: Privacy Policy for the MiChroNote app. This document describes how personal data is collected, used, and protected.
-version: 1.0
-lastUpdated: 2026-12-10
+version: 1.1
+lastUpdated: 2026-12-12
 lang: en
 updatedLabel: Last updated
 assetDepth: 2
@@ -136,7 +136,7 @@ You can export all your events (including those in the trash) to a file at any t
 
 **Exporting**
 
-1. Open the menu with the menu button at the top left, and choose "Backup" (バックアップ)
+1. Open the menu with the menu button at the top left, and choose "Backup & Restore" (バックアップと復元)
 2. Tap "Export" (書き出す)
 3. On the share screen, choose "Save to Files" or another option, and pick where to save
 
@@ -144,7 +144,7 @@ The date/time of the last backup is recorded only when saving or sending is comp
 
 **Importing**
 
-On the same Backup screen, tap one of the following and choose an exported file:
+On the same Backup & Restore screen, tap one of the following and choose an exported file:
 
 - **Import and merge** (合わせて読み込む): Imports the backup while keeping the current data. If the same event exists in both, the one updated more recently is kept (its tags are kept along with it)
 - **Import and replace** (置き換えて読み込む): Replaces the current data with the backup. Events not in the backup are not deleted but moved to the trash. A confirmation screen appears before importing
@@ -218,6 +218,7 @@ support (at) netplan.co.jp
 
 | Version | Date | Changes |
 |---------|-----|---------|
+| 1.1 | 2026-12-12 | Section 4.3: Renamed the menu item and screen from "Backup" to "Backup & Restore" to match the app |
 | 1.0 | 2026-12-10 | Removed the draft note at the top, as the version to be published. Section 1.1: Added whether the purchase has been made. Section 3.2: Changed the planned one-time purchase for cloud sync to a one-time in-app purchase that removes the limit on the number of events (up to 50 of your own events for free; sample events do not count). Added Section 3.3: How payment information is handled, what purchase information the app handles, and that the number of events is never sent |
 | 0.9 | 2026-12-09 | Renamed the app from "Rekisi Map Note" (歴史マップノート) to "MiChroNote". Overview: Described the app without limiting it to Japanese history |
 | 0.8 | 2026-12-07 | Section 2.3: Changed the map provider from the planned GSI Tiles (Geospatial Information Authority of Japan) to OpenFreeMap. Added the operator, what the provider receives and how it is handled, and that downloaded map data is temporarily stored on the device. Section 5.1: Changed "map images" to "map data" |
