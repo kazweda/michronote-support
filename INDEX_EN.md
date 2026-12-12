@@ -30,7 +30,7 @@ Look it up, write it down, and place it on the map. Notes you write yourself sta
 
 | Feature | Description |
 |-----|------|
-| Era slider | Switch the events on the map by era, from the Jōmon period to Reiwa |
+| Era slider | Move through time from about 5 million years ago to the 2000s to switch the events on the map. From 1 AD, each step is 100 years |
 | Notes on the map | Long-press the map to add an event, tap a marker to see the details |
 | Place search | Type a place name to pick an event's location on the map |
 | Grouped markers | Events close together are grouped into a circle showing how many there are |
@@ -44,7 +44,7 @@ Look it up, write it down, and place it on the map. Notes you write yourself sta
 | Field | Description |
 |-----|------|
 | Title | e.g. Battle of Sekigahara |
-| Date | An era and a year (leave the year blank if you don't know it) |
+| Year | A single year or a 100-year period such as the 1100s. Enter AD, BC, or "years ago" for the distant past |
 | Place | A position on the map (optional; you can add it later) |
 | Memo | Free text |
 | Source | A URL, a book page, etc. |
