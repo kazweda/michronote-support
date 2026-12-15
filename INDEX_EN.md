@@ -36,7 +36,7 @@ Look it up, write it down, and place it on the map. Notes you write yourself sta
 | Grouped markers | Events close together are grouped into a circle showing how many there are |
 | Sample events | Includes the events that mark the start of each era. You can edit or delete them freely |
 | Tags | Add your own tags, such as people, battles, or culture |
-| Backup & Restore | Export your events to a file and import them later |
+| Backup & restore | Export your events to a file and import them later |
 | Trash | Restore deleted events from the trash |
 
 ### What You Can Record
@@ -46,7 +46,7 @@ Look it up, write it down, and place it on the map. Notes you write yourself sta
 | Title | e.g. Battle of Sekigahara |
 | Year | A single year or a 100-year period such as the 1100s. Enter AD, BC, or "years ago" for the distant past |
 | Place | A position on the map (optional; you can add it later) |
-| Memo | Free text |
+| Notes | Free text |
 | Source | A URL, a book page, etc. |
 | Tags | People, battles, culture, etc. |
 
@@ -66,7 +66,7 @@ MiChroNote is a **notebook you write yourself**. Apart from the sample events, i
 
 - Your notes are stored on your device
 - No sign-up is required
-- From the Backup & Restore screen, you can export your events to a file and save it wherever you like, on your device or in cloud storage
+- From the Backup & restore screen, you can export your events to a file and save it wherever you like, on your device or in cloud storage
 - Import an exported file to bring your events back. You can merge it with your current events or replace them
 
 ---

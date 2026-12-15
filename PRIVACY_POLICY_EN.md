@@ -1,8 +1,8 @@
 ---
 title: Privacy Policy - MiChroNote
 description: Privacy Policy for the MiChroNote app. This document describes how personal data is collected, used, and protected.
-version: 1.1
-lastUpdated: 2026-12-12
+version: 1.2
+lastUpdated: 2026-12-15
 lang: en
 updatedLabel: Last updated
 assetDepth: 2
@@ -24,7 +24,7 @@ assetDepth: 2
 
 | Data Type | Collection Method | Purpose | Storage |
 |---------|--------|------|-------|
-| Event title, date, memo, source, tags | User input | Managing your notes | Local storage on the device |
+| Event title, date, notes, source, tags | User input | Managing your notes | Local storage on the device |
 | Event place (latitude and longitude on the map) | User input | Showing the event on the map and its historical place name | Local storage on the device |
 | Sample events | Initial data (editable and deletable by the user) | Showing the events that mark the start of each era | Local storage on the device |
 | Identifier (a random string) | Automatic | Telling events apart and importing backups | Local storage on the device |
@@ -128,7 +128,7 @@ You can access your data in the following ways:
 
 **About deleted events**:
 - Deleted events are moved to the trash with their content, and can be restored from the trash
-- Events permanently deleted from the trash have their content (title, date, place, memo, source, tags) removed from the device and cannot be restored
+- Events permanently deleted from the trash have their content (title, date, place, notes, source, tags) removed from the device and cannot be restored
 
 ### 4.3 Right to Data Portability
 
@@ -136,7 +136,7 @@ You can export all your events (including those in the trash) to a file at any t
 
 **Exporting**
 
-1. Open the menu with the menu button at the top left, and choose "Backup & Restore" (バックアップと復元)
+1. Open the menu with the menu button at the top left, and choose "Backup & restore" (バックアップと復元)
 2. Tap "Export" (書き出す)
 3. On the share screen, choose "Save to Files" or another option, and pick where to save
 
@@ -144,7 +144,7 @@ The date/time of the last backup is recorded only when saving or sending is comp
 
 **Importing**
 
-On the same Backup & Restore screen, tap one of the following and choose an exported file:
+On the same Backup & restore screen, tap one of the following and choose an exported file:
 
 - **Import and merge** (合わせて読み込む): Imports the backup while keeping the current data. If the same event exists in both, the one updated more recently is kept (its tags are kept along with it)
 - **Import and replace** (置き換えて読み込む): Replaces the current data with the backup. Events not in the backup are not deleted but moved to the trash. A confirmation screen appears before importing
@@ -218,6 +218,7 @@ support (at) netplan.co.jp
 
 | Version | Date | Changes |
 |---------|-----|---------|
+| 1.2 | 2026-12-15 | Sections 1.1 and 4.2: Renamed "memo" to "notes" to match the app. Section 4.3: Renamed the menu item and screen from "Backup & Restore" to "Backup & restore" to match the app |
 | 1.1 | 2026-12-12 | Section 4.3: Renamed the menu item and screen from "Backup" to "Backup & Restore" to match the app |
 | 1.0 | 2026-12-10 | Removed the draft note at the top, as the version to be published. Section 1.1: Added whether the purchase has been made. Section 3.2: Changed the planned one-time purchase for cloud sync to a one-time in-app purchase that removes the limit on the number of events (up to 50 of your own events for free; sample events do not count). Added Section 3.3: How payment information is handled, what purchase information the app handles, and that the number of events is never sent |
 | 0.9 | 2026-12-09 | Renamed the app from "Rekisi Map Note" (歴史マップノート) to "MiChroNote". Overview: Described the app without limiting it to Japanese history |
