@@ -83,7 +83,7 @@ Plans may change.
 ## Data We Use
 
 - The place list used for place search is built from OpenStreetMap data (© OpenStreetMap contributors, [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/))
-- You can [download the place list included in the app](https://github.com/kazweda/michronote-support/releases/tag/places-2026-12-07)
+- You can [download the place list included in the app](https://github.com/kazweda/michronote-support/releases/tag/places-2026-12-23)
 
 ---
 
