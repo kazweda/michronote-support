@@ -83,7 +83,7 @@ MiChroNote は**自分で書くノート**です。出来事の解説は、時�
 ## 使っているデータ
 
 - 地名で探すときの地名一覧は、OpenStreetMap のデータから作っています（© OpenStreetMap contributors、[ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/)）
-- アプリに入れている地名一覧は、[こちらからダウンロードできます](https://github.com/kazweda/michronote-support/releases/tag/places-2026-12-07)
+- アプリに入れている地名一覧は、[こちらからダウンロードできます](https://github.com/kazweda/michronote-support/releases/tag/places-2026-12-23)
 
 ---
 
