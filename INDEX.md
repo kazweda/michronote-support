@@ -1,6 +1,6 @@
 ---
 title: MiChroNote - 歴史マップノート｜時代と場所で書き留める
-description: 時代スライダーと地図を使って、歴史の出来事を時代と場所で書き留めていくノートアプリ。iOS・Android 向けに開発中です。
+description: 時代スライダーと地図を使って、歴史の出来事を時代と場所で書き留めていくノートアプリ。iOS・Android で使えます。
 lang: ja
 pageType: promo
 assetDepth: 0
@@ -10,7 +10,13 @@ assetDepth: 0
 
 **歴史マップノート｜時代と場所で書き留める**
 
-> 現在開発中です。公開時期は決まり次第、このページでお知らせします。
+## ダウンロード
+
+App Store と Google Play で公開しています。
+
+[![App Store](assets/badges/app-store-badge.svg)](https://apps.apple.com/jp/app/id6845322885)
+
+[![Google Play](assets/badges/google-play-badge.svg)](https://play.google.com/store/apps/details?id=jp.netplan.michronote)
 
 ---
 

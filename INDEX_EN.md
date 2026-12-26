@@ -1,6 +1,6 @@
 ---
 title: MiChroNote - History on a map & timeline
-description: A notebook app for writing down historical events by era and place, with an era slider and a map. In development for iOS & Android.
+description: A notebook app for writing down historical events by era and place, with an era slider and a map. Available for iOS & Android.
 lang: en
 pageType: promo
 assetDepth: 1
@@ -10,7 +10,13 @@ assetDepth: 1
 
 **History on a map & timeline**
 
-> Currently in development. The release date will be announced on this page.
+## Download
+
+Available on the App Store and Google Play.
+
+[![App Store](../assets/badges/app-store-badge.svg)](https://apps.apple.com/us/app/id6845322885)
+
+[![Google Play](../assets/badges/google-play-badge.svg)](https://play.google.com/store/apps/details?id=jp.netplan.michronote)
 
 ---
 
