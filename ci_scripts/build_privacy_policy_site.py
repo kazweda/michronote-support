@@ -52,6 +52,13 @@ PROMO_CSS = """
       }
 """
 
+POLICY_CSS = """
+      /* バージョン履歴表（h2 直後の唯一の表）の日付列だけ折り返さない */
+      h2 + table th:nth-child(2), h2 + table td:nth-child(2) {
+        white-space: nowrap;
+      }
+"""
+
 
 def build_html(markdown_text: str, meta: dict[str, str]) -> str:
     title = meta.get("title", "MiChroNote Privacy Policy")
@@ -80,7 +87,7 @@ def build_html(markdown_text: str, meta: dict[str, str]) -> str:
         "img-src https: data:; base-uri 'none'; "
         "form-action 'none';"
     )
-    extra_css = PROMO_CSS if page_type == "promo" else ""
+    extra_css = PROMO_CSS if page_type == "promo" else POLICY_CSS
     depth = meta.get("assetDepth", "")
     assets_prefix = "../" * int(depth) if depth else ""
     # アイコン画像を用意するまでは、アイコン関連のタグを出力しない
@@ -150,10 +157,6 @@ def build_html(markdown_text: str, meta: dict[str, str]) -> str:
       }}
       th {{
         word-break: keep-all;
-      }}
-      /* バージョン履歴表（h2 直後の唯一の表）の日付列だけ折り返さない */
-      h2 + table th:nth-child(2), h2 + table td:nth-child(2) {{
-        white-space: nowrap;
       }}
       code {{
         font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas,
